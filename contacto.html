@@ -1,0 +1,58 @@
+<!--
+Autora: Leire Barturen
+Asignatura: LMGSI
+Unidad: UD2
+Tarea: Tarea evaluativa 2: sitio web
+Documento de reflexión: https://docs.google.com/document/d/1dhpGPeksddCbH9_tlrlPgiwkFNpHUCegIR4NTGzChjk/edit?usp=sharing
+-->
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Berangoko Zinekluba</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+
+<body>
+    <header>
+        <h1>BERANGOKO ZINECLUBA</h1>
+    </header>
+    <!-- Uso de div para agrupar botones de menú -->
+    <div class="menu">
+        <nav>
+            <p><a class="botonMenu" href="index.html">Inicio</a></p>
+            <p><a class="botonMenu" href="sesiones.html">Sesiones</a></p>
+            <p><a class="botonMenu" href="noticias.html">Noticias</a></p>
+        </nav>
+    </div>
+    <main class="formulario">
+        <form class="formulario-contacto" action="mailto:l1barturen@birt.eus" method="post">
+            <fieldset>
+                <legend>Escríbenos:</legend>
+                <label>Nombre</label><input type="text" name="Nombre" required><br>
+                <label>Apellido</label><input type="text" name="apellido"><br>
+                <label>Email</label><input type="text" name="apellido" required><br>
+                <!-- Uso de placeholder para texto que desaparece al escribir en la caja de texto -->
+                <textarea name="mensaje" rows="10" cols="30"
+      placeholder="¿Tienes alguna propuesta, comentario o sugerencia? Somos todo oídos."></textarea>
+
+                <input class="botonFormulario" type="submit" value="Enviar">
+            </fieldset>
+        </form>
+    </main>
+    <footer>
+        <!-- Uso de div para agrupar botones de RRSS -->
+        <div class="rrss">
+            <img class="bluesky" src="img/bluesky.png" alt="bluesky">
+            <img class="instagram" src="img/instagram.png" alt="instagram">
+            <img class="tiktok" src="img/tiktok.png" alt="tiktok">
+        </div>
+        <div class="autoria">
+            <p><small>© 2025 Leire Barturen. Todos los derechos reservados.</small></p>
+        </div>
+    </footer>
+</body>
+
+</html>

@@ -1,0 +1,59 @@
+<!--
+Autora: Leire Barturen
+Asignatura: LMGSI
+Unidad: UD2
+Tarea: Tarea evaluativa 2: sitio web
+Documento de reflexión: https://docs.google.com/document/d/1dhpGPeksddCbH9_tlrlPgiwkFNpHUCegIR4NTGzChjk/edit?usp=sharing
+-->
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Berangoko Zinekluba</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+
+<body>
+    <header>
+        <h1>BERANGOKO ZINECLUBA</h1>
+    </header>
+    <!-- Uso de div para agrupar botones de menú -->
+    <div class="menu">
+        <nav>
+            <p><a class="botonMenu" href="sesiones.html">Sesiones</a></p>
+            <p><a class="botonMenu" href="noticias.html">Noticias</a></p>
+            <p><a class="botonMenu" href="contacto.html">Contacto</a></p>
+        </nav>
+    </div>
+    <main class="general">
+        <!-- Etiqueta semántica section -->
+        <section class="principal"><a href="sesiones.html">
+            <img src="img/pop.png" alt="cine antiguo">
+            <h1>Si te gusta el cine, pásate por nuestras sesiones y coloquios semanales.</h1>
+        </a></section>
+        <section class="lateral">
+            <!-- Etiqueta semántica article -->
+            <article class="semanal">
+                <a href="ficha.html"><img src="img/irati.jpg" alt="Irati de Paul Urkijo Alijo"></a>
+                <p class="titulo">Irati</p>
+                <p class="sinopsis">Sigue a Irati, una joven que guía a un grupo de cristianos y musulmanes en un viaje
+                    a un antiguo mundo mitológico, donde todo lo que tiene nombre existe,
+                    para intentar recuperar un tesoro perdido.</p>
+            </article>
+        </section>
+    </main>
+    <footer>
+        <!-- Uso de div para agrupar botones de RRSS y autoría -->
+        <div class="rrss">
+            <img class="bluesky" src="img/bluesky.png" alt="bluesky">
+            <img class="instagram" src="img/instagram.png" alt="instagram">
+            <img class="tiktok" src="img/tiktok.png" alt="tiktok">
+        </div>
+        <div class="autoria">
+            <p><small>© 2025 Leire Barturen. Todos los derechos reservados.</small></p>
+        </div>
+    </footer>
+</body>
+</html>
